@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu睡不醒_助眠生活指南_失眠改善好物</title>
+<meta name="description" content="uu睡不醒官方品牌站，专注助眠生活方式。提供睡眠科普、助眠好物甄选与睡前仪式方法，陪你找回安稳深睡。">
+<meta name="keywords" content="uu睡不醒,助眠,睡眠,失眠,深睡,睡前仪式,助眠好物">
+<meta name="author" content="uu睡不醒">
+<meta property="og:title" content="uu睡不醒_助眠生活指南_失眠改善好物">
+<meta property="og:description" content="uu睡不醒官方品牌站，专注助眠生活方式，提供睡眠科普、助眠好物甄选与睡前仪式方法。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#4f6bf5;
+    --brand-dark:#3145c9;
+    --brand-soft:#e8ecff;
+    --accent:#f2b544;
+    --ink:#1e2440;
+    --ink-2:#4a5273;
+    --line:#dde2f2;
+    --bg:#f6f7fd;
+    --bg-2:#ffffff;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(49,69,201,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,3vw,2rem);}
+  h3{font-size:1.1rem;}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+  .btn{
+    display:inline-block;padding:.78em 1.6em;border-radius:999px;
+    background:var(--brand);color:#fff;font-weight:600;border:none;cursor:pointer;
+    transition:transform .2s ease, background .2s ease, box-shadow .2s ease;
+    box-shadow:0 6px 18px rgba(79,107,245,.35);
+  }
+  .btn:hover{background:var(--brand-dark);transform:translateY(-2px);}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  .btn.ghost{background:transparent;color:var(--brand);box-shadow:none;border:1.5px solid var(--brand);}
+  .btn.ghost:hover{background:var(--brand-soft);}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);
+    backdrop-filter:blur(12px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:.85rem 0;gap:1rem;}
+  .logo{font-size:1.28rem;font-weight:800;color:var(--brand);display:flex;align-items:center;gap:.45rem;letter-spacing:.5px;}
+  .logo .dot{width:.62em;height:.62em;border-radius:50%;background:var(--accent);display:inline-block;}
+  .nav-links{display:flex;gap:1.5rem;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:600;color:var(--ink);}
+  .nav-links a{padding:.3rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+  .nav-links a:hover{color:var(--brand);border-color:var(--brand);}
+  .nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px;}
+  .burger{display:none;background:none;border:1.5px solid var(--line);border-radius:12px;padding:.45rem .6rem;cursor:pointer;}
+  .burger span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s;}
+  .burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+  .burger.open span:nth-child(2){opacity:0;}
+  .burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#eef1ff 0%,#dfe5ff 45%,#f4f6ff 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+    background:radial-gradient(circle at 35% 35%,rgba(242,181,68,.35),rgba(79,107,245,.05) 70%);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+    padding:clamp(2.5rem,6vw,5rem) 0;
+  }
+  .hero .eyebrow{
+    display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;color:var(--brand);
+    background:#fff;border-radius:999px;padding:.3em .95em;margin-bottom:1rem;box-shadow:var(--shadow);
+  }
+  .hero h1 span{color:var(--brand);}
+  .hero .lead{font-size:1.05rem;max-width:34rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+  .hero-art{
+    border-radius:24px;overflow:hidden;box-shadow:0 24px 60px rgba(49,69,201,.22);
+    transform:rotate(1.2deg);
+  }
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;}
+
+  /* stats strip */
+  .stats{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;text-align:center;}
+  .stats-grid strong{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand);font-weight:800;}
+  .stats-grid span{font-size:.86rem;color:var(--ink-2);}
+
+  /* sections */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:44rem;margin-bottom:2rem;}
+  .sec-head .tag{font-size:.8rem;font-weight:700;letter-spacing:.14em;color:var(--accent);text-transform:uppercase;}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--bg-2);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    transition:transform .25s ease, box-shadow .25s ease;display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .card:focus-within{box-shadow:0 0 0 3px var(--brand-soft);}
+  .card img{aspect-ratio:16/10;object-fit:cover;}
+  .card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+  .card h3{color:var(--ink);}
+  .card p{font-size:.93rem;flex:1;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:.4rem 0 1rem;padding:0;list-style:none;}
+  .chip{font-size:.78rem;font-weight:600;color:var(--brand);background:var(--brand-soft);padding:.2em .8em;border-radius:999px;}
+  .card .meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.6rem;font-size:.85rem;}
+  .like-btn{
+    background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.35em .85em;cursor:pointer;
+    font-size:.82rem;font-weight:600;color:var(--ink-2);transition:.2s;
+  }
+  .like-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .like-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+  /* filter */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+  .filter-btn{
+    background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:.45em 1.1em;
+    font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.2s;
+  }
+  .filter-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .empty-note{display:none;padding:1rem;text-align:center;color:var(--ink-2);font-size:.92rem;}
+
+  /* story / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+  .quote{
+    background:var(--brand-soft);border-left:4px solid var(--brand);border-radius:0 14px 14px 0;
+    padding:1rem 1.3rem;font-weight:600;color:var(--ink);margin:1.2rem 0;
+  }
+
+  /* steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+  .step{background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;border:1px solid var(--line);position:relative;transition:transform .25s,box-shadow .25s;}
+  .step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .step::before{
+    counter-increment:step;content:"0" counter(step);
+    display:inline-block;font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);
+    border-radius:10px;padding:.15em .55em;margin-bottom:.7rem;
+  }
+  .step h3{margin-bottom:.4em;}
+  .step p{font-size:.9rem;margin:0;}
+
+  /* faq */
+  .faq{max-width:52rem;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:1.05rem 1.3rem;cursor:pointer;
+    font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{color:var(--brand);}
+  .faq-q .icon{flex:0 0 auto;width:1.3rem;height:1.3rem;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.9rem;transition:transform .25s;}
+  .faq-item.open .faq-q .icon{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.3rem;}
+  .faq-a p{font-size:.93rem;padding-bottom:1rem;margin:0;}
+
+  /* cta */
+  .cta{
+    background:linear-gradient(120deg,var(--brand) 0%,#6a5cf0 55%,#8a6ff2 100%);
+    color:#fff;border-radius:26px;padding:clamp(2rem,5vw,3.4rem);text-align:center;
+    box-shadow:0 20px 50px rgba(79,107,245,.35);
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:rgba(255,255,255,.88);max-width:38rem;margin:0 auto 1.4rem;}
+  .cta .btn{background:#fff;color:var(--brand);}
+  .cta .btn:hover{background:#fff;transform:translateY(-2px);}
+
+  /* footer */
+  footer.site{background:#1b2140;color:#c6cdea;padding:3rem 0 2rem;margin-top:0;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  footer.site li{margin-bottom:.5rem;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:var(--ink);color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(79,107,245,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-dark);}
+
+  @media (max-width:1024px){
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:0;
+      border-bottom:1px solid var(--line);padding:0 4vw;max-height:0;overflow:hidden;
+      transition:max-height .3s ease;box-shadow:0 12px 24px rgba(49,69,201,.08);
+    }
+    .nav-links.open{max-height:340px;padding:.6rem 4vw 1rem;}
+    .nav-links li{padding:.55rem 0;border-bottom:1px dashed var(--line);}
+    .nav-links li:last-child{border-bottom:none;}
+    .burger{display:block;}
+    .hero-inner{grid-template-columns:1fr;padding-top:2rem;}
+    .hero-art{transform:none;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+    .cards{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"uu睡不醒",
+  "url":"https://uu-shui-bu-xing.example.com/",
+  "description":"uu睡不醒品牌官方网站，专注助眠生活方式、睡前仪式与失眠改善好物甄选。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"uu睡不醒",
+    "logo":"https://uu-shui-bu-xing.example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="uu睡不醒 首页"><span class="dot" aria-hidden="true"></span>uu睡不醒</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">品牌故事</a></li>
+      <li><a href="#guides">助眠指南</a></li>
+      <li><a href="#goods">好物甄选</a></li>
+      <li><a href="#ritual">睡前仪式</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">助眠生活方式品牌</span>
+        <h1>uu睡不醒，让每个夜晚<span>稳稳入梦</span></h1>
+        <p class="lead">我们相信安稳的睡眠不该是奢侈品。uu睡不醒围绕「睡眠节律、睡前仪式、睡眠环境」三条主线，整理可执行的助眠方法，甄选真正用得上的好物，帮助被失眠困扰的人重新找回一夜到天亮的感觉。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#guides">查看助眠指南</a>
+          <a class="btn ghost" href="#goods">挑选好物</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?auto=format&fit=crop&w=900&q=80" alt="uu睡不醒助眠主题：安静的卧室与柔和灯光，营造入睡氛围" loading="lazy" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div><strong>120+</strong><span>篇睡眠科普文章</span></div>
+      <div><strong>36</strong><span>款实测助眠好物</span></div>
+      <div><strong>7天</strong><span>节律调整计划</span></div>
+      <div><strong>8.6万</strong><span>位用户关注uu睡不醒</span></div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1511295742362-92c96b1cf484?auto=format&fit=crop&w=900&q=80" alt="uu睡不醒品牌团队整理的睡眠记录本与台灯，记录每日入睡时间" loading="lazy" width="900" height="720">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem;">
+          <span class="tag">Brand Story</span>
+          <h2>从「睡不醒」的困扰里，长出一个助眠品牌</h2>
+        </div>
+        <p>uu睡不醒最初只是一个记录作息的小习惯：把每天的入睡时间、醒来次数和第二天状态记在本子上。坚持三个月后，我们发现绝大多数人的睡眠问题并不是「睡得晚」这么简单，而是节律被打乱、环境被忽略、睡前仍处在高速运转的惯性里。</p>
+        <p>于是 uu睡不醒 把方法论整理成三件小事：白天晒够光、夜晚降够温、睡前慢下来。我们不鼓励硬熬，也不鼓吹任何一粒就睡的捷径，而是陪你把睡眠当成一件可以慢慢经营的事。</p>
+        <div class="quote">「好的助眠不是把自己逼睡，而是让身体重新认得夜晚。」—— uu睡不醒编辑部</div>
+        <p>目前团队由睡眠科普编辑、照明设计顾问与产品买手组成，所有推荐都会经过至少两周的真实使用与复盘，只留下真正改善入睡体验的选择。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section id="guides">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Sleep Guides</span>
+        <h2>uu睡不醒助眠指南：分类阅读，按需取用</h2>
+        <p>先用标签筛选你想解决的问题，再挑一篇开始读。每篇都尽量给出当天就能执行的动作，而不是空泛的建议。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="助眠指南分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="ritual">睡前仪式</button>
+        <button class="filter-btn" data-filter="env">睡眠环境</button>
+        <button class="filter-btn" data-filter="rhythm">节律调整</button>
+        <button class="filter-btn" data-filter="mind">情绪放松</button>
+      </div>
+
+      <div class="cards" id="guideCards">
+        <article class="card" data-cat="rhythm">
+          <img src="https://images.unsplash.com/photo-1495462911434-be47104d70fa?auto=format&fit=crop&w=800&q=80" alt="清晨阳光照进窗台，配合uu睡不醒节律调整方法帮助稳定生物钟" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>7天拉回生物钟：固定起床比早点睡更有效</h3>
+            <p>很多人把「早睡」当成目标，结果躺在床上越躺越清醒。uu睡不醒建议先固定起床时间，再借助晨间光照把节律往前拨，白天精力更稳，夜里自然困。</p>
+            <ul class="chips"><li class="chip">节律调整</li><li class="chip">光照</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="12" aria-live="polite">♡ 点赞 12</button>
+              <span>阅读 6 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="env">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="uu睡不醒睡眠环境建议：柔和暖光卧室与遮挡光线窗帘" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>卧室降温三度，比换一张床垫更快见效</h3>
+            <p>入睡时核心体温需要自然下降。把卧室温度调到略偏凉、被子换成透气材质，是成本最低的环境改造。uu睡不醒实测发现，很多人的夜醒次数会明显减少。</p>
+            <ul class="chips"><li class="chip">睡眠环境</li><li class="chip">温度</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="18" aria-live="polite">♡ 点赞 18</button>
+              <span>阅读 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ritual">
+          <img src="https://images.unsplash.com/photo-1512850183-6d7990f42385?auto=format&fit=crop&w=800&q=80" alt="uu睡不醒睡前仪式：一杯温水与一本纸质书，代替睡前刷手机" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>关灯前20分钟的慢仪式，让大脑收到下班的信号</h3>
+            <p>刷手机的问题不只是蓝光，更是信息刺激。uu睡不醒推荐把20分钟留给自己：温水、纸质书、简单的拉伸，把「待办」换成「已完成」的心理收尾。</p>
+            <ul class="chips"><li class="chip">睡前仪式</li><li class="chip">习惯</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="25" aria-live="polite">♡ 点赞 25</button>
+              <span>阅读 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mind">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=80" alt="uu睡不醒情绪放松方法：夜晚树林般的安静氛围帮助思绪安静" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>躺下就胡思乱想？试试「写下来再放下」</h3>
+            <p>大脑在担心遗忘时会反复提醒。睡前把明天的待办和此刻的念头写到纸上，相当于给记忆装了个外挂。uu睡不醒的读者反馈，这一步往往比数羊有用得多。</p>
+            <ul class="chips"><li class="chip">情绪放松</li><li class="chip">压力</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="31" aria-live="polite">♡ 点赞 31</button>
+              <span>阅读 5 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="env">
+          <img src="https://images.unsplash.com/photo-1520206183501-b80df61043c2?auto=format&fit=crop&w=800&q=80" alt="uu睡不醒遮光窗帘与夜间小夜灯，减少光污染对深睡的影响" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>窗帘、眼罩与小夜灯：光线的三重防线</h3>
+            <p>街灯、路由器指示灯、手机通知都会打断深睡。uu睡不醒建议先解决主光源漏光，再用低亮度暖色夜灯照顾夜间起身，避免开大灯让眼睛瞬间清醒。</p>
+            <ul class="chips"><li class="chip">睡眠环境</li><li class="chip">光线</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="9" aria-live="polite">♡ 点赞 9</button>
+              <span>阅读 4 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ritual">
+          <img src="https://images.unsplash.com/photo-1516522973472-f009f23bba59?auto=format&fit=crop&w=800&q=80" alt="uu睡不醒睡前呼吸练习：安静房间里的放松时刻" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>呼吸延长到6秒，身体会自动切换休息模式</h3>
+            <p>把呼气拉长，副交感神经更容易被激活。uu睡不醒推荐一个简单的四拍练习：吸气4秒、停1秒、呼气6秒，重复十几轮，心跳节奏也会跟着平稳下来。</p>
+            <ul class="chips"><li class="chip">睡前仪式</li><li class="chip">呼吸</li></ul>
+            <div class="meta">
+              <button class="like-btn" data-like="22" aria-live="polite">♡ 点赞 22</button>
+              <span>阅读 3 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">这个分类下暂时没有内容，换一个标签看看。</p>
+    </div>
+  </section>
+
+  <!-- GOODS -->
+  <section id="goods" style="background:linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Night Goods</span>
+        <h2>uu睡不醒好物甄选：只留下真正改善入睡体验的</h2>
+        <p>我们不在包装上做文章，只关心三件事：是否减少干扰、是否提升舒适度、是否能长期坚持使用。以下好物均经过团队与读者共同体验。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>遮光窗帘</h3>
+          <p>选择带侧面遮光条的款式，比单纯加厚布料更有效。uu睡不醒建议先量好窗框尺寸，避免漏光缝。</p>
+        </div>
+        <div class="step">
+          <h3>暖色夜灯</h3>
+          <p>色温控制在2700K以内，亮度可调，放在地脚线附近，夜间起身不刺眼。</p>
+        </div>
+        <div class="step">
+          <h3>透气被芯</h3>
+          <p>闷热是夜间醒来的常见原因，透气被芯配合薄的盖毯更灵活，季节切换也更省事。</p>
+        </div>
+        <div class="step">
+          <h3>白噪音机</h3>
+          <p>用稳定的雨声或风扇声遮住环境杂音，比戴耳塞更适合长期使用，也更安全。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section id="ritual">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head" style="margin-bottom:1rem;">
+          <span class="tag">Bedtime Ritual</span>
+          <h2>一套25分钟的睡前仪式，照着做就好</h2>
+        </div>
+        <p>仪式感的重点在于「可重复」。uu睡不醒把睡前准备拆成四个动作，每晚依序完成，让身体把这一串流程与入睡建立联系。</p>
+        <p>第一步是结束工作：把电脑合上，写下明天最重要的三件事。第二步是降光：只开一盏暖光小灯。第三步是降唤醒：用温水洗漱，水温略高于体温。第四步是躺下做呼吸练习，把注意力放回身体。</p>
+        <div class="quote">坚持两周后，大多数人会发现「上床就睡」不再需要靠意志力。</div>
+        <p>如果你仍然躺了很久睡不着，不要盯着钟表。起身到另一个房间做些无聊的事，等困意回来再回床——这是 uu睡不醒反复推荐的「不强迫入睡」原则。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1519947486511-46149fa0a254?auto=format&fit=crop&w=900&q=80" alt="uu睡不醒睡前仪式示意：暖光小灯旁的床头读物与放松饮品" loading="lazy" width="900" height="720">
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#ffffff;">
+    <div class="wrap faq">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于 uu睡不醒 的常见问答</h2>
+        <p>点击问题即可展开答案，看看是否正好对应你的困惑。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">uu睡不醒 的推荐适合所有人吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>我们的内容围绕一般性助眠习惯展开。如果长期严重入睡困难、夜间频繁惊醒或白天极度困倦，建议先咨询专业医生，把我们的建议当作日常节律管理的辅助。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">多久能看到睡眠改善？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>节律和习惯的调整通常需要一到三周。uu睡不醒建议先固定起床时间，连续记录七天入睡与醒来状态，再对照调整，变化往往比单独改一个晚上更明显。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">晚上运动会影响入睡吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>剧烈运动会让体温和心率上升，若离入睡时间太近，确实可能拖晚困意。可以改到傍晚前完成，或把夜间运动换成温和拉伸与散步。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">周末补觉可以吗？<span class="icon" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>偶尔补觉无妨，但把起床时间推迟两三个小时，相当于每周给生物钟换一次时区。uu睡不醒更推荐周末也尽量固定在相近时间起床，困了再用短午睡补回。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <h2>和 uu睡不醒 一起，把夜晚还给睡眠</h2>
+        <p>订阅「夜航信」，每周一封助眠小结：一篇方法、一个好物、一句给失眠者的提醒。没有促销，没有催单，只有安静的陪伴。</p>
+        <button class="btn" id="joinBtn">订阅夜航信</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>uu睡不醒</h4>
+        <p style="color:#9aa3c8;font-size:.9rem;">专注助眠生活方式、睡前仪式与睡眠环境优化的中文睡眠内容品牌，陪你慢慢把觉睡好。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#guides">助眠指南</a></li>
+          <li><a href="#goods">好物甄选</a></li>
+          <li><a href="#ritual">睡前仪式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门专题</h4>
+        <ul>
+          <li><a href="#guides">生物钟调整</a></li>
+          <li><a href="#goods">遮光与夜灯</a></li>
+          <li><a href="#faq">失眠常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>邮箱：hello@uu-shuibuxing.example</li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 uu睡不醒 保留所有权利</span>
+      <span>本站内容仅供睡眠生活方式参考，不替代专业医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* tag filter */
+  var btns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#guideCards .card');
+  var emptyNote = document.getElementById('emptyNote');
+  btns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.dataset.filter, shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyNote.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.like, 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + n;
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var panel = item.querySelector('.faq-a');
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('订阅成功，第一封夜航信将在本周四送达。');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
